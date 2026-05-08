@@ -1,0 +1,12 @@
+type,description,location,priorityScore,priorityLevel,keywords,weightedValue
+Water Leakage,severe water leakage causing flooding,Ward 5,9,High,"severe|flooding|leakage",1.2
+Pothole,large pothole on main road causing accidents,Main Street,8,High,"large|accident|main road|dangerous",1.1
+Garbage Overflow,garbage bins overflowing near residential area,Residential Ward,5,Medium,"overflowing|bins|residential",1.0
+Streetlight Issue,broken streetlight on dark alley,Alley Street,4,Low,"broken|dark|alley",0.9
+Sewage Problem,urgent sewage blockage causing overflow,Ward 3,10,High,"urgent|sewage|overflow|blockage",1.3
+Water Leakage,minor pipe leak in basement,Building Complex,6,Medium,"minor|pipe|basement|leak",1.0
+Road Damage,critical road damage near school zone,School Zone,9,High,"critical|school|damage|dangerous",1.2
+Garbage Overflow,regular garbage collection needed,Ward 2,3,Low,"regular|collection",0.8
+Pothole,small pothole on side road,Side Street,4,Low,"small|side road",0.9
+Water Leakage,emergency pipe burst on highway,Highway Junction,12,High,"emergency|pipe burst|highway",1.5
+

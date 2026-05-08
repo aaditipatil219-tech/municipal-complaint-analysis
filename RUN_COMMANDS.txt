@@ -1,0 +1,45 @@
+========================================
+QUICK START - COPY & PASTE COMMANDS
+========================================
+
+TERMINAL 1 - BACKEND:
+--------------------
+cd backend
+npm install
+npm start
+
+(You should see: "Server running on port 5000")
+
+KEEP THIS TERMINAL OPEN!
+
+
+TERMINAL 2 - FRONTEND:
+--------------------
+cd frontend
+npm install
+npm run dev
+
+(You should see: "Local: http://localhost:3000/")
+
+KEEP THIS TERMINAL OPEN!
+
+
+THEN OPEN BROWSER:
+--------------------
+Go to: http://localhost:3000
+
+
+TO STOP:
+--------------------
+Press Ctrl+C in both terminal windows
+
+
+TO RESTART LATER:
+--------------------
+cd backend && npm start
+cd frontend && npm run dev
+
+
+========================================
+
+

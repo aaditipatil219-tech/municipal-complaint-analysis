@@ -1,0 +1,15 @@
+Instructions to update your .env file:
+
+1. Open the file: backend\.env in your code editor
+
+2. Replace the MONGO_URI line with your MongoDB Atlas connection string
+
+Example of what the new .env file should look like:
+
+MONGO_URI=mongodb+srv://admin:your-password@cluster0.xxxxx.mongodb.net/municipal_complaints?retryWrites=true&w=majority
+JWT_SECRET=your-secret-key-change-this-in-production-please
+PORT=5000
+NODE_ENV=development
+
+Important: Replace "your-password" with your actual MongoDB Atlas password
+

@@ -1,0 +1,48 @@
+[
+  {
+    "type": "Water Leakage",
+    "description": "severe water leakage causing flooding",
+    "location": "Ward 5",
+    "priorityScore": 9,
+    "priorityLevel": "High",
+    "keywords": ["severe", "flooding", "leakage"],
+    "weightedValue": 1.2
+  },
+  {
+    "type": "Pothole",
+    "description": "large pothole on main road causing accidents",
+    "location": "Main Street",
+    "priorityScore": 8,
+    "priorityLevel": "High",
+    "keywords": ["large", "accident", "main road", "dangerous"],
+    "weightedValue": 1.1
+  },
+  {
+    "type": "Garbage Overflow",
+    "description": "garbage bins overflowing near residential area",
+    "location": "Residential Ward",
+    "priorityScore": 5,
+    "priorityLevel": "Medium",
+    "keywords": ["overflowing", "bins", "residential"],
+    "weightedValue": 1.0
+  },
+  {
+    "type": "Streetlight Issue",
+    "description": "broken streetlight on dark alley",
+    "location": "Alley Street",
+    "priorityScore": 4,
+    "priorityLevel": "Low",
+    "keywords": ["broken", "dark", "alley"],
+    "weightedValue": 0.9
+  },
+  {
+    "type": "Sewage Problem",
+    "description": "urgent sewage blockage causing overflow",
+    "location": "Ward 3",
+    "priorityScore": 10,
+    "priorityLevel": "High",
+    "keywords": ["urgent", "sewage", "overflow", "blockage"],
+    "weightedValue": 1.3
+  }
+]
+
